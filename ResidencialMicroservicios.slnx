@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="../Administracion.API/Administracion.API.csproj" />
+  <Project Path="../Apartamento.API/Apartamento.API.csproj" />
+  <Project Path="../Notificaciones.API/Notificaciones.API.csproj" />
+  <Project Path="../Seguridad.API/Seguridad.API.csproj" />
+  <Project Path="../Usuarios.API/Usuarios.API.csproj" />
+  <Project Path="../Visitantes.API/Visitantes.API.csproj" />
+  <Project Path="Residencial.comun/Residencial.comun.csproj" Id="cee87721-9a68-464a-9dbd-559765fadb09" />
+</Solution>
